@@ -1,0 +1,6 @@
+name = "zien-property"
+pages_build_output_dir = ".next"
+compatibility_date = "2024-01-12"
+
+# Environment Variables will be set via Cloudflare Dashboard
+# Don't put sensitive values here!

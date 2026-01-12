@@ -1,0 +1,67 @@
+{
+  "properties": [
+    {
+      "id": "prop_1",
+      "title": "Modern Luxury House Ram Intra",
+      "description": "Beautiful modern house with swimming pool, located in prime area of Ram Intra.",
+      "property_type": "house",
+      "listing_type": "sale",
+      "price_sale": 15900000,
+      "price_rent": null,
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "floor_area": 350,
+      "land_area": 100,
+      "address": "Ram Intra Soi 12",
+      "district": "Bang Khen",
+      "province": "Bangkok",
+      "is_featured": true,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1600596542815-e328d4de4bf7?auto=format&fit=crop&w=800&q=80"
+      ]
+    },
+    {
+      "id": "prop_2",
+      "title": "Luxury Condo Sukhumvit 55",
+      "description": "High-end condominium in the heart of Thong Lo. High floor with city view.",
+      "property_type": "condo",
+      "listing_type": "rent",
+      "price_sale": null,
+      "price_rent": 45000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floor_area": 85,
+      "land_area": 0,
+      "address": "Sukhumvit 55",
+      "district": "Watthana",
+      "province": "Bangkok",
+      "is_featured": true,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+      ]
+    },
+    {
+      "id": "prop_3",
+      "title": "Empty Land Bang Na-Trad",
+      "description": "Large plot of land suitable for warehouse or commercial development.",
+      "property_type": "land",
+      "listing_type": "sale",
+      "price_sale": 25000000,
+      "price_rent": null,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "floor_area": 0,
+      "land_area": 400,
+      "address": "Bang Na-Trad Km.12",
+      "district": "Bang Phli",
+      "province": "Samut Prakan",
+      "is_featured": false,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+      ]
+    }
+  ]
+}
